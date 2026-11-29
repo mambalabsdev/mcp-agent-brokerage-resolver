@@ -95,7 +95,7 @@ Pay per event on Apify, billed to your Apify account. Prices in USD.
 
 | Event | Free plan | Bronze | Silver | Gold |
 |---|---|---|---|---|
-| `agent-resolved`, per matched lookup row | $0.005 | $0.00475 | $0.0045 | $0.00425 |
+| `agent-resolved`, per matched lookup row | $0.00195 | $0.001852 | $0.001755 | $0.001657 |
 | `roster-row`, per roster row | $0.002 | $0.0019 | $0.0018 | $0.0017 |
 | `apify-actor-start`, per run start | $0.0005 | $0.000475 | $0.00045 | $0.000425 |
 
