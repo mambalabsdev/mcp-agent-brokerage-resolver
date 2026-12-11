@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Agent to Brokerage Resolver actor on Apify. Give it a licensed US real estate agent, by license number or by name and state, and get the brokerage of record from the official state license register, that brokerage's active agent count and size band, and the agent's license status and expiry. It can also list every active agent at a brokerage, or every brokerage office in a zip code.
 
+![Agent to Brokerage Resolver output sample](docs/screenshots/agent-brokerage-resolver.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
